@@ -32,8 +32,6 @@ export function SEO({
       <meta name="twitter:title" content={title} />
       <meta name="twitter:description" content={description} />
       <meta name="twitter:image" content={imageUrl} />
-      <meta name="twitter:site" content="@tiburonmartillo" />
-      <meta name="twitter:creator" content="@tiburonmartillo" />
     </Head>
   );
 }
