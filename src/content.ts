@@ -141,7 +141,7 @@ export type CaseStudy = {
 
 export const contact = {
   email: "sivillanueva@proton.me",
-  linkedin: "https://linkedin.com/in/tiburonmartillo",
+  linkedin: "https://linkedin.com/in/sivillanueva",
   cv: "/sergio-villanueva-cv.pdf",
 };
 

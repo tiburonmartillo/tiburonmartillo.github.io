@@ -215,7 +215,7 @@ Estructura: **Qué asumí → qué pasó en realidad → qué haría diferente.*
 
 **Orden en todas las páginas:**
 ```
-linkedin.com/in/tiburonmartillo ↗   ← principal
+linkedin.com/in/sivillanueva ↗   ← principal
 sivillanueva@proton.me              ← secundario
 DESCARGAR CV ↓                      ← terciario, solo en homepage y casos
 ```

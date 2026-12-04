@@ -33,7 +33,7 @@ El frame “Recorrido completo” de Figma es un índice interno del prototipo y
 - Conservar el texto de Figma en español, incluidos métricas, títulos, etiquetas y cuerpo de los casos.
 - Preservar los enlaces confirmados en el prototipo:
   - Email: `sivillanueva@proton.me`
-  - LinkedIn: `https://linkedin.com/in/tiburonmartillo`
+  - LinkedIn: `https://linkedin.com/in/sivillanueva`
   - Mapeo Verde: `https://mapeoverde.org`
 - El usuario adjuntará el CV en PDF. Al implementarlo, copiarlo y normalizarlo como `public/sergio-villanueva-cv.pdf`; todos los CTA “Descargar CV” deben apuntar a ese archivo con atributo `download`.
 
