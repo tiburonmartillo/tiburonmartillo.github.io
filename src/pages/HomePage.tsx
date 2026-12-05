@@ -49,7 +49,7 @@ export function HomePage() {
       <section className="hero page-container">
         <div className="hero-meta">
           <Eyebrow>DATA PRODUCT DESIGNER</Eyebrow>
-          <span className="folio">01 — HOME</span>
+          <span className="folio">01 - HOME</span>
         </div>
         <h1>
           Diseño productos de datos
@@ -123,10 +123,10 @@ export function HomePage() {
               />
               <div className="project-card-copy">
                 <span>
-                  {project.client} · {project.year}
+                  {project.client} - {project.year}
                 </span>
                 <h3>
-                  {project.title} — {project.subtitle}
+                  {project.title} - {project.subtitle}
                 </h3>
                 <p>{project.summary}</p>
                 <b>Ver caso completo →</b>
@@ -166,7 +166,7 @@ export function ProjectVisual({
           <img src="/assets/portfolio/c99f8.svg" alt="" />
           <img src="/assets/portfolio/95063.svg" alt="" />
         </div>
-        <strong>3,265 tiendas · riesgo de mantenimiento</strong>
+        <strong>3,265 tiendas - riesgo de mantenimiento</strong>
         <div className="heatmap">
           {Array.from({ length: 48 }, (_, i) => (
             <i key={i} />

@@ -134,7 +134,7 @@ export function SiteFooter() {
           </a>
         </div>
         <div className="footer-legal">
-          <span>SERGIO VILLANUEVA · 2026</span>
+          <span>SERGIO VILLANUEVA - 2026</span>
           <span>SITIO DISEÑADO EN FIGMA</span>
         </div>
       </div>

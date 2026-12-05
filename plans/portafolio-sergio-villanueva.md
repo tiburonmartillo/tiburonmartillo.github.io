@@ -1,4 +1,4 @@
-# Plan de implementación — Portafolio Sergio Villanueva
+# Plan de implementación - Portafolio Sergio Villanueva
 
 ## 1. Objetivo y alcance
 
@@ -58,9 +58,9 @@ El frame “Recorrido completo” de Figma es un índice interno del prototipo y
 
 Publicar rutas limpias e indexables:
 
-- `/` — Presentación.
-- `/acerca-de-mi/` — Perfil y experiencia.
-- `/proyectos/` — Índice de casos.
+- `/` - Presentación.
+- `/acerca-de-mi/` - Perfil y experiencia.
+- `/proyectos/` - Índice de casos.
 - `/proyectos/rec/`
 - `/proyectos/capital-allocation/`
 - `/proyectos/mapeo-verde/`

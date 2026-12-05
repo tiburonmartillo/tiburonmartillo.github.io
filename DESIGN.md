@@ -1,7 +1,7 @@
 ---
 version: alpha
 name: Prism
-description: Sistema visual del portafolio de Sergio Villanueva — papel cálido, tinta editorial y una capa de datos en mono que nunca compite con el contenido.
+description: Sistema visual del portafolio de Sergio Villanueva - papel cálido, tinta editorial y una capa de datos en mono que nunca compite con el contenido.
 colors:
   primary: "#14654A"
   on-primary: "#F4F1EC"
@@ -245,14 +245,14 @@ El tono es de documento impreso, no de dashboard. Papel cálido (`canvas`) en lu
 
 Dos paletas con un trabajo distinto: la del portafolio (superficie y lectura) y la de producto (las capturas de Walmart dentro de los casos). Nunca se mezclan en el mismo bloque.
 
-- **Primary (`#14654A`)** — verde de acción y énfasis: enlaces, etiquetas de sección, cifras destacadas, foco. Es el único color saturado del sistema base; si aparece dos veces en la misma vista, ambas deben ser accionables o ambas evidencia.
-- **Accent-tint (`#8FBFA6`)** — verde claro para texto sobre superficies oscuras (menú móvil, bloques inversos). No se usa sobre papel: pierde contraste.
-- **Accent-wash (`#D9E7DF`)** — fondo de etiqueta de captura y estados suaves. Nunca como fondo de bloques grandes.
-- **Ink / Ink-body / Muted** — jerarquía de lectura: títulos, párrafos y metadatos. `muted` es para datos de apoyo (folios, pies de figura, conteos), nunca para copy corrido.
-- **Canvas / Surface / Surface-muted / Line** — papel, tarjeta elevada, relleno secundario y filete. Los bordes son de 1 px y siempre `line`; no hay sombras de color.
-- **Inverse / On-inverse** — bloques oscuros completos (menú, citas, cierres). El texto sobre `inverse` es `on-inverse`, salvo enlaces, que pasan a `accent-tint`.
-- **Product-*** (`blue #0053E2`, `navy #001E60`, `mist #EEF3FD`, `yellow #FFC220`, `sky #A9C7F5`, `gray #8A8F98`, `sand #EFD9A8`) — solo dentro de recreaciones y mockups de producto. Están documentados para que las capturas se dibujen con la marca correcta, no para decorar el sitio.
-- **Notice (`#6B5B2E` sobre `#FFF6E5`, punto `#B07C12`)** — avisos de datos ficticios o confidencialidad.
+- **Primary (`#14654A`)** - verde de acción y énfasis: enlaces, etiquetas de sección, cifras destacadas, foco. Es el único color saturado del sistema base; si aparece dos veces en la misma vista, ambas deben ser accionables o ambas evidencia.
+- **Accent-tint (`#8FBFA6`)** - verde claro para texto sobre superficies oscuras (menú móvil, bloques inversos). No se usa sobre papel: pierde contraste.
+- **Accent-wash (`#D9E7DF`)** - fondo de etiqueta de captura y estados suaves. Nunca como fondo de bloques grandes.
+- **Ink / Ink-body / Muted** - jerarquía de lectura: títulos, párrafos y metadatos. `muted` es para datos de apoyo (folios, pies de figura, conteos), nunca para copy corrido.
+- **Canvas / Surface / Surface-muted / Line** - papel, tarjeta elevada, relleno secundario y filete. Los bordes son de 1 px y siempre `line`; no hay sombras de color.
+- **Inverse / On-inverse** - bloques oscuros completos (menú, citas, cierres). El texto sobre `inverse` es `on-inverse`, salvo enlaces, que pasan a `accent-tint`.
+- **Product-*** (`blue #0053E2`, `navy #001E60`, `mist #EEF3FD`, `yellow #FFC220`, `sky #A9C7F5`, `gray #8A8F98`, `sand #EFD9A8`) - solo dentro de recreaciones y mockups de producto. Están documentados para que las capturas se dibujen con la marca correcta, no para decorar el sitio.
+- **Notice (`#6B5B2E` sobre `#FFF6E5`, punto `#B07C12`)** - avisos de datos ficticios o confidencialidad.
 
 ## Typography
 
@@ -282,7 +282,7 @@ El sistema es plano. La profundidad se expresa con **superficie y filete**, no c
 
 ## Shapes
 
-Los radios vienen de Prism · Foundations y son parte del sistema: `xs` 2, `sm` 4, `md` 8, `lg` 12, `xl` 18, `2xl` 24, `full` 999.
+Los radios vienen de Prism - Foundations y son parte del sistema: `xs` 2, `sm` 4, `md` 8, `lg` 12, `xl` 18, `2xl` 24, `full` 999.
 
 - `full` se reserva para botones, chips y píldoras.
 - `lg` es el radio de tarjeta; `sm`/`xs` para etiquetas y avisos.
@@ -291,14 +291,14 @@ Los radios vienen de Prism · Foundations y son parte del sistema: `xs` 2, `sm` 
 
 ## Components
 
-- **Botones** — píldora de 44 px de alto mínimo. Primario: fondo `primary`, texto `on-primary`; en hover invierte a `ink`/`canvas`. Secundario: filete de 1 px en `ink` sobre `canvas`, mismo hover invertido. Nunca hay un tercer botón en la misma acción.
-- **Etiqueta de sección (`section-label`)** — mono 13/18, mayúsculas, `primary`. Es el único elemento que puede preceder a un `display-*`.
-- **Metricstat** — cifra en `metric-md` sobre filete superior `line`, con etiqueta mono debajo. Las cifras se alinean: misma cantidad de decimales y unidad explícita.
-- **Capturetag** — píldora `accent-wash` con texto `primary` para declarar «recreación representativa · datos ficticios». Obligatoria en toda imagen que no sea captura real.
-- **Toolchip** — chip `surface-muted` con mono 12 para tecnologías (Power BI, SQL, Figma).
-- **Card** — `surface` + borde `line` + radio `lg` + 24 px de padding. Título `heading-sm`, cuerpo `body-sm` en `muted`, métodos en mono `primary`.
-- **Notice** — aviso cálido (`notice-bg` / `notice-ink`) con punto `notice-dot`; se usa para confidencialidad o datos simulados.
-- **Nav** — enlaces en Inter 15 con subrayado animado de 1 px en `primary`; el estado actual es `primary` con subrayado visible. En móvil, panel `inverse` a pantalla completa con enlaces en `display-sm` y folios en `accent-tint`.
+- **Botones** - píldora de 44 px de alto mínimo. Primario: fondo `primary`, texto `on-primary`; en hover invierte a `ink`/`canvas`. Secundario: filete de 1 px en `ink` sobre `canvas`, mismo hover invertido. Nunca hay un tercer botón en la misma acción.
+- **Etiqueta de sección (`section-label`)** - mono 13/18, mayúsculas, `primary`. Es el único elemento que puede preceder a un `display-*`.
+- **Metricstat** - cifra en `metric-md` sobre filete superior `line`, con etiqueta mono debajo. Las cifras se alinean: misma cantidad de decimales y unidad explícita.
+- **Capturetag** - píldora `accent-wash` con texto `primary` para declarar «recreación representativa - datos ficticios». Obligatoria en toda imagen que no sea captura real.
+- **Toolchip** - chip `surface-muted` con mono 12 para tecnologías (Power BI, SQL, Figma).
+- **Card** - `surface` + borde `line` + radio `lg` + 24 px de padding. Título `heading-sm`, cuerpo `body-sm` en `muted`, métodos en mono `primary`.
+- **Notice** - aviso cálido (`notice-bg` / `notice-ink`) con punto `notice-dot`; se usa para confidencialidad o datos simulados.
+- **Nav** - enlaces en Inter 15 con subrayado animado de 1 px en `primary`; el estado actual es `primary` con subrayado visible. En móvil, panel `inverse` a pantalla completa con enlaces en `display-sm` y folios en `accent-tint`.
 
 ## Do's and Don'ts
 
@@ -313,7 +313,7 @@ Los radios vienen de Prism · Foundations y son parte del sistema: `xs` 2, `sm` 
 
 ## Sincronización con Figma
 
-La fuente de verdad visual es el frame **Sistema de diseño** (`14:1035`) del archivo `e77pbvBpkek0QBlsjOu9pM`, y la colección de variables **Prism · Foundations**.
+La fuente de verdad visual es el frame **Sistema de diseño** (`14:1035`) del archivo `e77pbvBpkek0QBlsjOu9pM`, y la colección de variables **Prism - Foundations**.
 
 Correspondencias que conviene conocer antes de tocar tokens:
 
@@ -341,6 +341,6 @@ Este documento cubre solo lo visual. La norma de copy vive en `plans/guia-conten
 
 - **Cifras.** Siempre en `metric-md` o `label-mono` con `tabular-nums`, con unidad y periodo visibles en la misma pieza. Si la métrica es proyectada, la nota va en el mismo bloque, no en un pie lejano.
 - **Máximo dos CTAs por página**, y LinkedIn antes que el correo. El CTA de cierre de un caso no puede ser el correo.
-- **Toda figura no real lleva `capturetag`** («recreación representativa · datos ficticios») en la leyenda, dentro de la propia imagen o inmediatamente debajo.
+- **Toda figura no real lleva `capturetag`** («recreación representativa - datos ficticios») en la leyenda, dentro de la propia imagen o inmediatamente debajo.
 - **Listas en oraciones completas**: el bullet no se usa para encadenar sintagmas, así que el interlineado de `body-*` debe aguantar dos o tres líneas sin apretarse.
 - **Metadatos** en `es_MX`; el copy de `meta-description` incluye la métrica principal del caso y no repite el H1.

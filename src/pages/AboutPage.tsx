@@ -3,17 +3,17 @@ import { Eyebrow } from "../components/Editorial";
 
 const experience = [
   {
-    date: "FEB 2022 — OCT 2026",
-    company: "Walmart de México y Centroamérica · vía Radius",
+    date: "FEB 2022 - OCT 2026",
+    company: "Walmart de México y Centroamérica - vía Radius",
     role: "Data Product Designer / UX Specialist",
     bullets: [
       "Diseñé productos analíticos para Finanzas, Operaciones y Real Estate en México y Centroamérica, integrando información de CRM, ServiceNow, Tririga y fuentes externas.",
-      "Codiseñé en Figma el sistema corporativo Clapp 2 —hoy Living Design— y establecí lineamientos de Gobierno UX y evaluación heurística.",
+      "Codiseñé en Figma el sistema corporativo Clapp 2 -hoy Living Design- y establecí lineamientos de Gobierno UX y evaluación heurística.",
       "Reduje de 26 a 5 horas la elaboración de proyectos de inversión y diseñé un modelo de priorización para 3,265 tiendas, con una reducción proyectada de 3% sobre un gasto anual base de $28,000 M MXN.",
     ],
   },
   {
-    date: "DIC 2020 — FEB 2022",
+    date: "DIC 2020 - FEB 2022",
     company: "Financiera Independencia",
     role: "UX/UI Designer",
     bullets: [
@@ -23,7 +23,7 @@ const experience = [
     ],
   },
   {
-    date: "AGO 2018 — NOV 2020",
+    date: "AGO 2018 - NOV 2020",
     company: "Experienciasmx.travel",
     role: "UX/UI Developer",
     bullets: [
@@ -40,12 +40,12 @@ export function AboutPage() {
       <section className="about-hero page-container">
         <div className="hero-meta">
           <Eyebrow>ACERCA DE MÍ</Eyebrow>
-          <span className="folio">02 — PERFIL</span>
+          <span className="folio">02 - PERFIL</span>
         </div>
         <div className="about-hero-grid">
           <div>
             <h1>Sergio Villanueva</h1>
-            <p className="role-line">Data Product Designer · Business Intelligence · UX</p>
+            <p className="role-line">Data Product Designer - Business Intelligence - UX</p>
             <p className="hero-summary">
               Llevo más de ocho años diseñando productos internos para retail, finanzas y turismo.
               Trabajo con equipos de Finanzas, Operaciones, Real Estate y Datos para organizar
@@ -74,7 +74,7 @@ export function AboutPage() {
               src="/assets/portfolio/perfil%202021.png"
               alt="Sergio Villanueva"
             />
-            <small>AGUASCALIENTES · MÉXICO</small>
+            <small>AGUASCALIENTES - MÉXICO</small>
           </div>
         </div>
       </section>
@@ -104,34 +104,34 @@ export function AboutPage() {
           <Eyebrow>EDUCACIÓN</Eyebrow>
           <h3>Licenciatura en Programación e Innovación Digital</h3>
           <p>
-            Enfoque en IT Project Management · Universidad Intercultural para la Igualdad · En
+            Enfoque en IT Project Management - Universidad Intercultural para la Igualdad - En
             curso, 2026–2029
           </p>
           <h3>Licenciatura en Diseño Gráfico Digital</h3>
           <p>UNID Aguascalientes</p>
           <Eyebrow>CERTIFICACIONES</Eyebrow>
-          <p>Make Foundation Certificate · 2023</p>
-          <p>Scrum Fundamentals Certified · Codellege</p>
-          <p>Web Developer Certification · Softtek</p>
+          <p>Make Foundation Certificate - 2023</p>
+          <p>Scrum Fundamentals Certified - Codellege</p>
+          <p>Web Developer Certification - Softtek</p>
           <Eyebrow>IDIOMAS</Eyebrow>
-          <p>Español nativo · Inglés B2 (TOEIC)</p>
+          <p>Español nativo - Inglés B2 (TOEIC)</p>
         </div>
         <div>
           <Eyebrow>HABILIDADES</Eyebrow>
           <h3>Producto y UX</h3>
           <p>
-            User-Centered Design · Design Research · Design Thinking · Arquitectura de información ·
-            KPI Design · Design Systems
+            User-Centered Design - Design Research - Design Thinking - Arquitectura de información -
+            KPI Design - Design Systems
           </p>
           <h3>Datos y visualización</h3>
-          <p>Power BI · Visual Analytics · Dashboard Design · Data Storytelling · SQL · Python</p>
+          <p>Power BI - Visual Analytics - Dashboard Design - Data Storytelling - SQL - Python</p>
           <h3>Diseño y desarrollo</h3>
           <p>
-            Figma · Figma Make · Lovable · GitHub Copilot · Zeplin · React · Angular · Tailwind ·
-            JavaScript · HTML5 · CSS3 · Git · GitHub
+            Figma - Figma Make - Lovable - GitHub Copilot - Zeplin - React - Angular - Tailwind -
+            JavaScript - HTML5 - CSS3 - Git - GitHub
           </p>
           <h3>Cloud, automatización y metodologías</h3>
-          <p>Google Cloud Platform · Make · Teams · Opencode · Scrum · Agile · Kanban</p>
+          <p>Google Cloud Platform - Make - Teams - Opencode - Scrum - Agile - Kanban</p>
         </div>
       </section>
     </>

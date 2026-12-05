@@ -13,49 +13,49 @@ export const routes: RouteInfo[] = [
   {
     key: "home",
     path: "/",
-    title: "Sergio Villanueva · Data Product Designer",
+    title: "Sergio Villanueva - Data Product Designer",
     description:
-      "Portafolio de Sergio Villanueva — 8 años diseñando productos de datos en México. Casos de Walmart, Financiera Independencia y Mapeo Verde.",
+      "Portafolio de Sergio Villanueva - 8 años diseñando productos de datos en México. Casos de Walmart, Financiera Independencia y Mapeo Verde.",
   },
   {
     key: "about",
     path: "/acerca-de-mi/",
-    title: "Acerca de mí · Sergio Villanueva",
+    title: "Acerca de mí - Sergio Villanueva",
     description:
       "Experiencia de Sergio Villanueva diseñando productos internos, Business Intelligence y herramientas de datos para retail y finanzas.",
   },
   {
     key: "projects",
     path: "/proyectos/",
-    title: "Proyectos · Sergio Villanueva",
+    title: "Proyectos - Sergio Villanueva",
     description:
       "Cuatro casos de producto con métricas reales: de una semana a 15 minutos en autorización de créditos, y un monitor ambiental ciudadano construido de cero.",
   },
   {
     key: "rec",
     path: "/proyectos/rec/",
-    title: "REC · Evaluación de proyectos de inversión",
+    title: "REC - Evaluación de proyectos de inversión",
     description:
       "Diseño del producto de inversión que redujo de 26 a 5 horas la elaboración de proyectos para Walmart México.",
   },
   {
     key: "capital-allocation",
     path: "/proyectos/capital-allocation/",
-    title: "Capital Allocation · Sergio Villanueva",
+    title: "Capital Allocation - Sergio Villanueva",
     description:
       "Tablero multivariable para priorizar $28,000 MM MXN en mantenimiento correctivo entre 3,265 tiendas de Walmart México.",
   },
   {
     key: "mapeo-verde",
     path: "/proyectos/mapeo-verde/",
-    title: "Mapeo Verde · Sergio Villanueva",
+    title: "Mapeo Verde - Sergio Villanueva",
     description:
       "Cómo convertí 888 PDFs ambientales en un monitor ciudadano con Postgres y Supabase. Proyecto independiente, en producción.",
   },
   {
     key: "coa-crowd",
     path: "/proyectos/coa-crowd/",
-    title: "COA Crowd · Sergio Villanueva",
+    title: "COA Crowd - Sergio Villanueva",
     description: "Caso de estudio: autorización de créditos de una semana a 15 minutos.",
   },
 ];

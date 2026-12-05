@@ -67,7 +67,7 @@ function NextProjectCTA({ project }: { project: CaseStudy }) {
         <div>
           <Eyebrow>SIGUIENTE PROYECTO</Eyebrow>
           <h2>
-            {project.nextProject.title} · {project.nextProject.subtitle}
+            {project.nextProject.title} - {project.nextProject.subtitle}
           </h2>
         </div>
         <InternalLink
@@ -88,7 +88,7 @@ export function CaseStudyPage({ project }: { project: CaseStudy }) {
         <header className="case-hero page-container">
           <div className="hero-meta">
             <Eyebrow>
-              {project.client} · {project.year}
+              {project.client} - {project.year}
             </Eyebrow>
             <span className="folio">{project.number}</span>
           </div>
@@ -96,7 +96,7 @@ export function CaseStudyPage({ project }: { project: CaseStudy }) {
           <p className="case-subtitle">{project.subtitle}</p>
           <p className="hero-summary">{project.summary}</p>
           <p className="product-label">
-            {project.productLabel ?? "PRODUCTO"} · {project.product}
+            {project.productLabel ?? "PRODUCTO"} - {project.product}
           </p>
           <div className="facts">
             {project.facts.map(([label, value]) => (
@@ -119,12 +119,12 @@ export function CaseStudyPage({ project }: { project: CaseStudy }) {
             <ProjectVisual slug={project.slug} image={project.image} alt={project.imageAlt} />
           )}
           <figcaption>
-            {project.figureTitle ?? `${project.title} · Vista representativa`}
+            {project.figureTitle ?? `${project.title} - Vista representativa`}
             <span>
               {project.figureCaption ??
                 (project.image
                   ? "CAPTURA DEL PRODUCTO"
-                  : "RECREACIÓN REPRESENTATIVA · DATOS FICTICIOS")}
+                  : "RECREACIÓN REPRESENTATIVA - DATOS FICTICIOS")}
             </span>
           </figcaption>
           {project.figureNote && <p className="figure-note">{project.figureNote}</p>}

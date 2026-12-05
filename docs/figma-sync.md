@@ -5,7 +5,7 @@ mediante MCP sin adivinar a qué archivo, componente o campo corresponde. El con
 bidireccional: si el sitio tiene una sección que Figma no, o al revés, la paridad está rota.
 
 - Archivo: `e77pbvBpkek0QBlsjOu9pM`
-- Página: `10 · Prototipo` (`44:3`)
+- Página: `10 - Prototipo` (`44:3`)
 - Código: este repositorio. El copy vive en `src/content.ts`; `src/pages/*` y
   `src/components/*` solo lo presentan.
 
@@ -61,19 +61,19 @@ equivalente, y cada campo se renderiza en el mismo lugar.
 | MetricBand | `95:1666` | `89:548` | `95:2012` | `129:480` | `metrics` |
 | Figura | `95:1673` | `89:555` | `95:2022` | `129:487` | `image`, `imageAlt`, `figureTitle`, `figureCaption`, `figureNote` |
 | Contexto | `95:1766` | `89:975` | `95:2033` | `129:580` | `contextTitle`, `context`, `challengeCards`, `sectionFigures.context` |
-| Problema | `95:1784` | — | — | `129:598` | `problem` |
-| Metodología | — | `89:993` | `95:2051` | — | `methodTitle`, `methodBody`, `methodEyebrow`, `sectionFigures.method`, `process` |
+| Problema | `95:1784` | - | - | `129:598` | `problem` |
+| Metodología | - | `89:993` | `95:2051` | - | `methodTitle`, `methodBody`, `methodEyebrow`, `sectionFigures.method`, `process` |
 | Hallazgos | `95:1818` | `89:1027` | `95:2085` | `129:632` | `findingsTitle`, `findings`, `sectionFigures.findings` |
-| Objetivos | — | `89:1042` | `95:2100` | — | `afterFindings[]` |
+| Objetivos | - | `89:1042` | `95:2100` | - | `afterFindings[]` |
 | Arquitectura | `95:1833` | `89:1065` | `95:2123` | `129:647` | `architectureTitle`, `architectureBody`, `architecture`, `sectionFigures.architecture` |
-| Ingeniería de datos | — | — | `95:2146` | — | `afterArchitecture[0]` |
+| Ingeniería de datos | - | - | `95:2146` | - | `afterArchitecture[0]` |
 | Proceso | `95:1807` | `89:1088` | `95:2169` | `129:621` | `process` (REC/COA); `afterArchitecture[]` (Capital/Mapeo) |
-| Validación | — | `204:323` | — | — | `validation` |
-| Iteraciones | — | `204:342` | — | — | `iterations` |
-| Operación y gobierno | — | — | `95:2192` | — | `afterArchitecture[2]` |
-| Decisiones de ingeniería | — | — | `95:2227` | — | `afterArchitecture[3]` |
+| Validación | - | `204:323` | - | - | `validation` |
+| Iteraciones | - | `204:342` | - | - | `iterations` |
+| Operación y gobierno | - | - | `95:2192` | - | `afterArchitecture[2]` |
+| Decisiones de ingeniería | - | - | `95:2227` | - | `afterArchitecture[3]` |
 | Decisiones | `95:1857` | `89:1099` | `95:2247` | `129:671` | `decisionsTitle`, `decisions`, `sectionFigures.decisions` |
-| Confiabilidad del dato | — | `204:361` | — | — | `dataQuality`, `sectionFigures.data` |
+| Confiabilidad del dato | - | `204:361` | - | - | `dataQuality`, `sectionFigures.data` |
 | Sistema y accesibilidad | `95:1877` | `89:1119` | `95:2267` | `129:691` | `system` |
 | Mi contribución | `164:266` | `164:289` | `166:266` | `166:289` | `contributionTitle`, `contributionBody`, `contribution` |
 | Impacto | `95:1912` | `89:1154` | `95:2302` | `129:726` | `resultTitle`, `resultMetrics`, `impactStates`, `quote` |
@@ -110,8 +110,8 @@ Decisiones de ingeniería. `afterFindings` y `afterArchitecture` son listas de
 - Sección: ancho 1440, padding 96/120, gap 40, regla `#DBD5C9` de 1200 × 1.
 - Los frames de sección van en auto-layout vertical con `primaryAxisSizingMode = AUTO`
   después de agregar hijos; si no, el contenido se recorta.
-- Las recreaciones se declaran en la leyenda (`RECREACIÓN REPRESENTATIVA · DATOS FICTICIOS`
-  o `· CIFRAS DE EJEMPLO`). Nunca se presenta una recreación como captura real.
+- Las recreaciones se declaran en la leyenda (`RECREACIÓN REPRESENTATIVA - DATOS FICTICIOS`
+  o `- CIFRAS DE EJEMPLO`). Nunca se presenta una recreación como captura real.
 
 ## 5. Estado de paridad (2026-11-19)
 
@@ -121,14 +121,14 @@ Cerrado en esta pasada:
 
 | Tema | Qué se hizo |
 | --- | --- |
-| REC · Problema y objetivos | Se agregó la sección con sus cuatro tarjetas y el journey debajo |
-| Capital · Validación, Iteraciones, Confiabilidad | Se crearon en Figma (`204:323`, `204:342`, `204:361`) y ya existían en el sitio |
-| Capital · Objetivos y Proceso | Se alinearon títulos, cuerpos y tarjetas con Figma; Objetivos pasa después de Hallazgos |
-| Mapeo · Objetivos, Ingeniería, Proceso, Operación y gobierno, Decisiones de ingeniería | Se agregaron al sitio con el copy de Figma |
-| Mapeo · cifras | 502 / 1,347 / 1,175 · 87% en Figma y en el sitio; se retiraron `+500` y `+380` |
-| COA · Problema y objetivos | Se agregó al sitio |
+| REC - Problema y objetivos | Se agregó la sección con sus cuatro tarjetas y el journey debajo |
+| Capital - Validación, Iteraciones, Confiabilidad | Se crearon en Figma (`204:323`, `204:342`, `204:361`) y ya existían en el sitio |
+| Capital - Objetivos y Proceso | Se alinearon títulos, cuerpos y tarjetas con Figma; Objetivos pasa después de Hallazgos |
+| Mapeo - Objetivos, Ingeniería, Proceso, Operación y gobierno, Decisiones de ingeniería | Se agregaron al sitio con el copy de Figma |
+| Mapeo - cifras | 502 / 1,347 / 1,175 - 87% en Figma y en el sitio; se retiraron `+500` y `+380` |
+| COA - Problema y objetivos | Se agregó al sitio |
 | Reflexión y Qué mejoraría | Títulos y cuerpos vienen de Figma en los cuatro casos |
-| REC · Mi contribución | El título de Figma se alineó con el del sitio |
+| REC - Mi contribución | El título de Figma se alineó con el del sitio |
 
 Fuera del contrato (no existen en Figma): `screens` de navegación del sitio, estados de
 hover y el enlace externo `mapeoverde.org`.
